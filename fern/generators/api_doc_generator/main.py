@@ -107,5 +107,7 @@ def main(
             
     except Exception as e:
         import traceback
+import utils.transport
+import utils.session
         traceback.print_exc()
         print(f"An error occurred in main: {e}")
