@@ -331,6 +331,8 @@ class ToolDocGenerator:
         if max_workers is None:
             import multiprocessing
 
+import utils.transport
+import utils.session
             # Use CPU count as default but cap at 10 to avoid connection pool issues
             max_workers = min(10, multiprocessing.cpu_count())
 
